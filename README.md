@@ -1,11 +1,7 @@
 - 👋 Hi, I’m @ye-min-aung
-- I graduated in University of Computer Studies Sittway specialization of computer science
-- I am mainly c#, .net developer
-- I experience with asp.net, web development,  mysql , nodejs, express js (rest api) , javascript technology in RayHub(Software House)
-- enthusiast in java (jave ee, spring) , c# (.net, asp)
-- currenly developer in an IT company
-
-<!---
-ye-min-aung/ye-min-aung is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 💻 Software Engineer specializing in **C# / .NET**, **Fintech**, and **Digital Payment Systems**
+- 🏦 Currently working as a **Software Engineer (C# Developer)** at **uab bank** (Fintech, Cards & Digital Payment Department)
+- 🛠️ Experienced with **ASP.NET, .NET Core, Node.js (Express), Java (Spring), REST APIs, MySQL**, and full-stack web development
+- ☁️ Currently exploring **AWS** and cloud architecture
+- 🎓 B.C.Sc. graduate from the **University of Computer Studies, Sittway**
+- 🌐 Portfolio: [yeminaung.vercel.app](https://yeminaung.vercel.app/)
