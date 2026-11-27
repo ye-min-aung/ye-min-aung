@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ye-min-aung
-- 💻 Software Engineer specializing in **C# / .NET**, **Fintech**, and **Digital Payment Systems**
+- 💻 Software Engineer specializing in **C# / .NET**, **Fintech**, **Digital Payment**, and **POS Systems**
 - 🏦 Currently working as a **Software Engineer (C# Developer)** at **uab bank** (Fintech, Cards & Digital Payment Department)
-- 🛠️ Experienced with **ASP.NET, .NET Core, Node.js (Express), Java (Spring), REST APIs, MySQL**, and full-stack web development
+- 🛠️ 2+ years of experience building **Enterprise POS & Retail Systems**, along with **ASP.NET, .NET Core, Node.js (Express), Java (Spring), REST APIs**, and **MySQL**
 - ☁️ Currently exploring **AWS** and cloud architecture
 - 🎓 B.C.Sc. graduate from the **University of Computer Studies, Sittway**
 - 🌐 Portfolio: [yeminaung.vercel.app](https://yeminaung.vercel.app/)
